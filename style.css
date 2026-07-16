@@ -1,0 +1,36 @@
+h1 img{
+    width:50px;
+    
+}
+
+.wiki{
+    color:green;
+}
+
+.site{
+    color:limegreen;
+}
+
+.Pvp{
+    color:red;
+}
+
+.Building{
+    color:brown;
+}
+
+.Trapping{
+    color:purple;
+}
+
+.Ender{
+    color:rgb(93, 0, 93);
+}
+
+.Keno{
+    font-size: 20px;
+}
+
+.Favoriteconsole{
+    color:yellow;
+}
